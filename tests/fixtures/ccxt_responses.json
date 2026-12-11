@@ -1,0 +1,45 @@
+{
+  "_note": "Sample responses in ccxt's unified format, written by hand for the tests. Values are illustrative, not real market data.",
+  "binanceusdm": {
+    "funding": {
+      "BTC/USDT:USDT": {"symbol": "BTC/USDT:USDT", "fundingRate": 0.0001, "markPrice": 64000.0, "fundingTimestamp": 1796947200000, "interval": "8h"},
+      "ETH/USDT:USDT": {"symbol": "ETH/USDT:USDT", "fundingRate": 0.00005, "markPrice": 2400.0, "fundingTimestamp": 1796947200000, "interval": "8h"},
+      "SOL/USDT:USDT": {"symbol": "SOL/USDT:USDT", "fundingRate": -0.00002, "markPrice": 95.0, "fundingTimestamp": 1796947200000, "interval": "8h"}
+    },
+    "open_interest": {
+      "BTC/USDT:USDT": {"symbol": "BTC/USDT:USDT", "openInterestAmount": 80000.0},
+      "ETH/USDT:USDT": {"symbol": "ETH/USDT:USDT", "openInterestAmount": 2000000.0},
+      "SOL/USDT:USDT": {"symbol": "SOL/USDT:USDT", "openInterestAmount": 9000000.0}
+    }
+  },
+  "bybit": {
+    "funding": {
+      "BTC/USDT:USDT": {"symbol": "BTC/USDT:USDT", "fundingRate": 0.00008, "markPrice": 64010.0, "fundingTimestamp": 1796947200000, "interval": "8h"},
+      "ETH/USDT:USDT": {"symbol": "ETH/USDT:USDT", "fundingRate": 0.00012, "markPrice": 2401.0, "fundingTimestamp": 1796947200000, "interval": "8h"},
+      "SOL/USDT:USDT": {"symbol": "SOL/USDT:USDT", "fundingRate": 0.00001, "markPrice": 95.1, "fundingTimestamp": 1796947200000, "interval": "8h"}
+    },
+    "open_interest": {
+      "BTC/USDT:USDT": {"symbol": "BTC/USDT:USDT", "openInterestValue": 3500000000.0},
+      "ETH/USDT:USDT": {"symbol": "ETH/USDT:USDT", "openInterestValue": 1900000000.0},
+      "SOL/USDT:USDT": {"symbol": "SOL/USDT:USDT", "openInterestValue": 450000000.0}
+    }
+  },
+  "okx": {
+    "funding": {
+      "BTC/USDT:USDT": {"symbol": "BTC/USDT:USDT", "fundingRate": 0.00006, "markPrice": 63990.0, "fundingTimestamp": 1796947200000, "nextFundingTimestamp": 1796976000000},
+      "ETH/USDT:USDT": {"symbol": "ETH/USDT:USDT", "fundingRate": 0.00004, "markPrice": 2399.5, "fundingTimestamp": 1796947200000, "nextFundingTimestamp": 1796976000000},
+      "SOL/USDT:USDT": {"symbol": "SOL/USDT:USDT", "fundingRate": 0.00003, "markPrice": 94.9, "fundingTimestamp": 1796947200000, "nextFundingTimestamp": 1796976000000}
+    },
+    "open_interest": {
+      "BTC/USDT:USDT": {"symbol": "BTC/USDT:USDT", "openInterestAmount": 25000.0, "openInterestValue": 1599750000.0}
+    }
+  },
+  "hyperliquid": {
+    "funding": {
+      "BTC/USDC:USDC": {"symbol": "BTC/USDC:USDC", "fundingRate": 0.0000125, "markPrice": 64005.0, "fundingTimestamp": 1796940000000, "interval": "1h"},
+      "ETH/USDC:USDC": {"symbol": "ETH/USDC:USDC", "fundingRate": 0.00001, "markPrice": 2400.5, "fundingTimestamp": 1796940000000, "interval": "1h"},
+      "SOL/USDC:USDC": {"symbol": "SOL/USDC:USDC", "fundingRate": -0.000005, "markPrice": 95.05, "fundingTimestamp": 1796940000000, "interval": "1h"}
+    },
+    "open_interest": {}
+  }
+}
