@@ -23,7 +23,7 @@ A funding rate looks attractive until you annualize it correctly and subtract fe
 Requires Python 3.11 or newer.
 
 ```bash
-git clone https://github.com/<your-user>/funding-scanner.git
+git clone https://github.com/laloc64/funding-scanner.git
 cd funding-scanner
 python3 -m venv .venv
 source .venv/bin/activate
